@@ -4,6 +4,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.res.Resources;
 import android.graphics.Color;
+import android.media.MediaPlayer;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
@@ -23,6 +24,7 @@ public class MainActivity extends AppCompatActivity {
     private CardView cardSpaghetti, cardSalad, cardPancakes;
     private TextView spaghetti, salad, pancakes;
     private boolean filterBreakfast, filterLunch, filterDinner = false;
+    MediaPlayer launchApp, openRecipe;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -48,6 +50,10 @@ public class MainActivity extends AppCompatActivity {
         spaghetti = findViewById(R.id.spaghetti);
         salad = findViewById(R.id.salad);
         pancakes = findViewById(R.id.pancakes);
+        launchApp = MediaPlayer.create(MainActivity.this,R.raw.hellothere);
+        openRecipe = MediaPlayer.create(MainActivity.this,R.raw.mariocoin);
+
+        launchApp.start();
 
         btnEng.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -171,6 +177,7 @@ public class MainActivity extends AppCompatActivity {
             public void onClick(View v) {
                 Intent intent = new Intent(MainActivity.this, Spaghetti.class);
                 startActivity(intent);
+                openRecipe.start();
             }
         });
 
@@ -179,6 +186,7 @@ public class MainActivity extends AppCompatActivity {
             public void onClick(View v) {
                 Intent intent = new Intent(MainActivity.this, Salad.class);
                 startActivity(intent);
+                openRecipe.start();
             }
         });
 
@@ -187,6 +195,7 @@ public class MainActivity extends AppCompatActivity {
             public void onClick(View v) {
                 Intent intent = new Intent(MainActivity.this, Pancakes.class);
                 startActivity(intent);
+                openRecipe.start();
             }
         });
     }

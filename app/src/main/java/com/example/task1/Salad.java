@@ -1,8 +1,11 @@
 package com.example.task1;
 
+import android.net.Uri;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.ImageButton;
+import android.widget.MediaController;
+import android.widget.VideoView;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -13,6 +16,7 @@ import androidx.core.view.WindowInsetsCompat;
 public class Salad extends AppCompatActivity {
 
     private ImageButton btnBack;
+    VideoView videoPlayer;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -26,6 +30,13 @@ public class Salad extends AppCompatActivity {
         });
 
         btnBack = findViewById(R.id.btn_back);
+        videoPlayer = findViewById(R.id.videoPlayer);
+        Uri myVideoUri= Uri.parse( "android.resource://" + getPackageName() + "/" + R.raw.salad);
+        videoPlayer.setVideoURI(myVideoUri);
+        MediaController mediaController = new MediaController(this);
+        videoPlayer.setMediaController(mediaController);
+        mediaController.setMediaPlayer(videoPlayer);
+        videoPlayer.start();
 
         btnBack.setOnClickListener(new View.OnClickListener() {
             @Override

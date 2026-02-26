@@ -29,11 +29,12 @@
             android:textSize="20sp"
             android:textStyle="bold" />
 
-        <ImageView
+        <VideoView
+            android:id="@+id/videoPlayer"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:layout_margin="10dp"
-            android:src="@drawable/salad" />
+            android:layout_height="256dp"
+            android:layout_gravity="center"
+            android:layout_margin="10dp" />
 
         <TextView
             android:layout_width="match_parent"
