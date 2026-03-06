@@ -60,4 +60,10 @@
         Rompere le uova in una ciotola, aggiungere il latte caldo, il sale, lo zucchero, l\'olio vegetale e il bicarbonato di sodio mescolato con l\'aceto. Sbattere bene con una frusta o una forchetta.\n
         Setacciare la farina. Aggiungere un cucchiaio alla volta. Sbattere bene per evitare grumi.\n
         Preriscaldare la padella. Cuocere i crepes in una padella asciutta e calda, ungendola solo prima del primo crepes. Cuocere fino a doratura prima da un lato e poi dall\'altro.</string>
+    <string name="hrs">orologio</string>
+    <string name="min">minuti</string>
+    <string name="sec">secondi</string>
+    <string name="timer_ingredients">Timer 1: Ingredienti per friggere</string>
+    <string name="timer_sauce">Timer 2: cottura a fuoco lento della salsa</string>
+    <string name="timer_egg">Timer 3: Bollire le uova</string>
 </resources>

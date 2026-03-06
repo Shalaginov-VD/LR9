@@ -62,4 +62,10 @@
         Crack the eggs into a bowl, add warm milk, salt, sugar, vegetable oil, and baking soda mixed with vinegar. Beat well with a whisk or fork.\n
         Sift the flour. Add one tablespoon at a time. Beat well to avoid lumps.\n
         Preheat the frying pan. Cook the crepes in a dry, hot frying pan, greasing it only before the first crepes. Bake until golden brown on one side, then the other.</string>
+    <string name="hrs">hours</string>
+    <string name="min">minutes</string>
+    <string name="sec">seconds</string>
+    <string name="timer_ingredients">Timer 1: Frying ingredients</string>
+    <string name="timer_sauce">Timer 2: Simmering sauce</string>
+    <string name="timer_egg">Timer 3: Boiling eggs</string>
 </resources>
